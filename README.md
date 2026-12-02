@@ -3,6 +3,10 @@
 
 # Android GPX Parser
 
+# NOTICE: I am no longer maintaning this project.
+Almost ten years have passed since I started this, and I have no more time to stay up-to-date.
+I am looking for volounteers to take over this project.
+
 ## Table of Contents:
 1. [Description](#description)
 2. [Module Structures](#module-structure)
@@ -13,10 +17,9 @@
 7. [License](#license)
 
 ## Description
-A library to parse XML GPX files, built for Android. The reference schema is the [Topografix GPX 1.1](http://www.topografix.com/GPX/1/1/).  
+A library to parse GPX files, built for Android. The reference schema is the [Topografix GPX 1.1](http://www.topografix.com/GPX/1/1/).  
 In addition, it parses the `speed` extension, when provided as a `double` number.
 
-What are XML Gpx Files? 
 GPX is an XML file format to represent GPS data: coordinates, routes, waypoints, and more. 
 
 Pull requests are welcome! Please check the [issues](https://github.com/ticofab/android-gpx-parser/issues) and open a pull request when done: you will have made the world a better place.
@@ -55,7 +58,7 @@ dependencyResolutionManagement {
 
 For older verions of Gradle: 
 ```
-//in project-level build.gradle
+// in project-level build.gradle
 allprojects {
     repositories {
         maven { url 'https://jitpack.io' }
