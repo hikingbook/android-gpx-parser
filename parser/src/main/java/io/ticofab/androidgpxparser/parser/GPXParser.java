@@ -588,7 +588,7 @@ public class GPXParser {
             String name = parser.getName();
 
             // Support gpxhb namespace
-            if (parser.getNamespace().equals(GPXHB) || parser.getPrefix().equals(GPXHB)) {
+            if (GPXHB.equals(parser.getNamespace()) || GPXHB.equals(parser.getPrefix())) {
                 List<String> images = new ArrayList<>();
                 List<Float> loadWeights = new ArrayList<>();
                 switch (name) {
